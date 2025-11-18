@@ -1,0 +1,18 @@
+---
+import {Image} from "astro:assets"
+import Logo from "../assets/logo.png"
+---
+<header class="fixed top-0 left-0 w-full z-50 ">
+  <div class="container mx-auto flex justify-between items-center p-8">
+    <div class="flex">
+      <Image src={Logo} alt="Logo" class="w-52" />
+    </div>
+
+    <nav class="flex gap-8 list-none text-white font-semibold text-xl">
+      <li><a href="#" class="">Inicio</a></li>
+      <li><a href="#" class="">Servicios</a></li>
+      <li><a href="#" class="">Contacto</a></li>
+      <li><a href="#" class="">Sobre nosotros</a></li>
+    </nav>
+  </div>
+</header>

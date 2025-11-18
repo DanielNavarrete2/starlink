@@ -1,0 +1,22 @@
+---
+import { Image } from "astro:assets";
+import Inicio from "../assets/inicio.webp";
+---
+
+<section class="relative w-full h-screen">
+  <!-- Imagen de fondo -->
+  <Image 
+    src={Inicio} 
+    alt="Fondo de inicio" 
+    class="absolute inset-0 w-full h-full object-cover -z-10" 
+  />
+
+  <!-- Contenido encima -->
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center">
+    <h1 class="text-7xl font-bold mb-4">Starlink para el hogar</h1>
+    <p class="text-2xl text-gray-300">Internet de alta velocidad estable, donde sea que viva.</p>
+    <p class="text-2xl text-gray-300">$35.000/mes, con un coscto por el hardware de $200.000.</p>
+  </div>
+</section>
+
+
